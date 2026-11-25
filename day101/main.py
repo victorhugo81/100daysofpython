@@ -4,10 +4,11 @@
 # Description: Python results table + plot + CSV export
 # ======================
 
+from pathlib import Path
+
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
-from pathlib import Path
 
 FORECAST_YEARS = 5
 
@@ -17,8 +18,10 @@ def main():
     # -----------------------------
     # Paths
     # -----------------------------
-    data_file = Path("data") / "enrollment.csv"
-    output_dir = Path("output")
+    # Resolve paths relative to this script so it works from any directory
+    base_dir = Path(__file__).resolve().parent
+    data_file = base_dir / "data" / "enrollment.csv"
+    output_dir = base_dir / "output"
     output_dir.mkdir(exist_ok=True)
 
     if not data_file.exists():

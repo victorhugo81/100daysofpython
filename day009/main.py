@@ -5,7 +5,7 @@
 # ======================
 
 # Import ASCII logo from external file
-from art import LOGO   
+from art import LOGO
 
 # Display the game logo
 print(LOGO)
@@ -42,14 +42,12 @@ def find_highest_bidder(bidding_dictionary):
     print("\nName   |  Bid Amount")
     print("-------------------------------------------")
 
-    # Get sorted list of amounts
-    sorted_amounts = sorted(bidding_dictionary.values(), reverse=True)
+    # Sort (name, amount) pairs by amount, highest first, so tied bids print once each
+    sorted_bids = sorted(bidding_dictionary.items(), key=lambda item: item[1], reverse=True)
 
     # Display all bids entered
-    for amount in sorted_amounts:
-        for bidder in bidding_dictionary:
-            if bidding_dictionary[bidder] == amount:
-                print(f"{bidder} - ${amount}")
+    for bidder, amount in sorted_bids:
+        print(f"{bidder} - ${amount}")
 
     # Display winner information
     print("\n-------------------------------------------")

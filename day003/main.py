@@ -5,6 +5,7 @@
 # ======================
 import random
 
+
 def main():
     # ASCII art for the game
 
@@ -56,11 +57,12 @@ def main():
         print(f"Computer chose: {game_images[computer_choice]}")
 
         # comparing player choice
-        if user_choice == 0 and computer_choice == 2:
-            print("You win!")
-        elif user_choice == 1 and computer_choice == 0:
-            print("You win!")
-        elif user_choice == 2 and computer_choice == 1:
+        # Rock beats scissors, paper beats rock, scissors beats paper
+        if (
+            (user_choice == 0 and computer_choice == 2)
+            or (user_choice == 1 and computer_choice == 0)
+            or (user_choice == 2 and computer_choice == 1)
+        ):
             print("You win!")
         elif user_choice == computer_choice:
             print("It's a draw!")

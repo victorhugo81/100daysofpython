@@ -23,6 +23,10 @@ def birthdate():
             continue  # Ask again
 
         now = datetime.now()
+        if birthdate > now:
+            print("Error: Birthdate cannot be in the future.")
+            continue
+
         time_in_between = now - birthdate
         total_days = time_in_between.days
         total_seconds = int(time_in_between.total_seconds())

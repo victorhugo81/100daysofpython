@@ -59,7 +59,12 @@ def caesar_cipher():
         text = input("Type your message: ").lower()
 
         # Get the shift amount (how many positions to shift each letter)
-        shift = int(input("Type the shift number: "))
+        while True:
+            try:
+                shift = int(input("Type the shift number: "))
+                break
+            except ValueError:
+                print("Invalid input. Please type a whole number.")
 
         # Run the cipher with the provided inputs
         plain2cipher(original_text=text, shift_amount=shift, encode_or_decoder=direction)

@@ -6,9 +6,10 @@
 
 
 import random
-from hangman_words import word_list
+
 from hangman_art import HANGMANART, LOGO, TROPHY
- 
+from hangman_words import word_list
+
 
 def hangman():
     # Display the game logo at the start 
@@ -35,7 +36,12 @@ def hangman():
 
     while not game_over:
         print(f"******************************** {lives}/6 LIVES LEFT ********************************")
-        guess = input("\nGuess a letter: ").lower()
+        guess = input("\nGuess a letter: ").strip().lower()
+
+        # Only accept a single character (empty or multi-letter guesses would match by substring)
+        if len(guess) != 1:
+            print("Please enter exactly one character.")
+            continue
 
         # Warn the player if they've already guessed this letter and skip
         if guess in correct_letters or guess in wrong_letters:

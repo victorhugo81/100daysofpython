@@ -6,9 +6,9 @@
 # ======================
 
 # Import ASCII logo from external file
-from art import LOGO
 import random
 
+from art import LOGO
 
 # Display the blackjack logo and welcome message
 print(LOGO)
@@ -27,21 +27,23 @@ def calculate_score(cards):
     if sum(cards) == 21 and len(cards) == 2:
         # Blackjack
         return 0
-    if 11 in cards and sum(cards) > 21:
+    # Count aces as 1 instead of 11, one at a time, until the hand is 21 or under
+    while 11 in cards and sum(cards) > 21:
         cards.remove(11)
         cards.append(1)
     return sum(cards)
 
 # Compare scores and return (result_message, outcome) where outcome is "win", "lose", or "draw".
 def compare(u_score, c_score):
-    if u_score == c_score:
+    # Busting always loses, even if the computer also busts
+    if u_score > 21:
+        return "You went over. You lose 😭", "lose"
+    elif u_score == c_score:
         return "Draw 🙃", "draw"
     elif c_score == 0:
         return "Lose, opponent has Blackjack 😱", "lose"
     elif u_score == 0:
         return "Win with a Blackjack 😎", "win"
-    elif u_score > 21:
-        return "You went over. You lose 😭", "lose"
     elif c_score > 21:
         return "Opponent went over. You win 😁", "win"
     elif u_score > c_score:
