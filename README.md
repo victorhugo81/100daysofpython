@@ -10,17 +10,16 @@ This repository tracks my progress through the "100 Days of Python" challenge, w
 
 ```
 100daysofpython/
-|
+├── day000/
+│   └── main.py          # Day 0 project
 ├── day001/
-│   └── main.py  # Day 1 Project
-|
-├── day002/
-│   └── main.py  # Day 2 Project
-|
-├── day003/
-│   └── main.py  # Day 3 Project
+│   └── main.py          # Day 1 project
 ├── ...
-|
+├── day012/
+│   ├── main.py          # Day 12 project
+│   ├── art.py           # ASCII art used by the game
+│   ├── pyproject.toml   # uv project config (newer days)
+│   └── uv.lock
 ├── .gitignore
 └── README.md
 ```
@@ -28,7 +27,7 @@ This repository tracks my progress through the "100 Days of Python" challenge, w
 ## Setup
 
 ### Prerequisites
-- Python 3.8 or higher
+- Python 3.12 or higher (some newer days require Python 3.14 — check the `pyproject.toml` in that day's folder)
 - [uv](https://docs.astral.sh/uv/)
 
 ### Installation
@@ -39,23 +38,30 @@ git clone git@github.com:victorhugo81/100daysofpython.git
 cd 100daysofpython
 ```
 
-2. Every folder have uv dependency UV List in its folder.
+2. Move into the folder of the day you want to run:
+```bash
+cd day012
+```
 
-3. cd into the new a project folder.
-
-4. Install dependencies with uv:
+3. If the folder has a `pyproject.toml`, install its dependencies with uv:
 ```bash
 uv sync
 ```
 
-The dependencies will be installed in a virtual environment managed by uv.
+uv creates and manages a virtual environment for that project automatically. Earlier days (without a `pyproject.toml`) use only the standard library and need no install step.
 
 ## How to Run
 
-Each day's project can be run independently:
+Each day's project runs independently. From inside the day's folder:
 
 ```bash
-uv run [file_name.py]
+uv run main.py
+```
+
+For days without a `pyproject.toml`, plain Python works too:
+
+```bash
+python3 main.py
 ```
 
 
@@ -75,20 +81,21 @@ uv run [file_name.py]
 
 ## Project Index
 
-| Day | Project Level     | Project Description 
-|-----| ----------------- | --------------------------------------- |
-| [000](https://github.com/victorhugo81/100daysofpython/blob/main/day000/main.py) | Beginner | Band Name Generator 
-| [001](https://github.com/victorhugo81/100daysofpython/blob/main/day001/main.py) | Beginner | Tip Calculator
-| [002](https://github.com/victorhugo81/100daysofpython/blob/main/day002/main.py) | Beginner | The Pyramid Escape Room
-| [003](https://github.com/victorhugo81/100daysofpython/blob/main/day003/main.py) | Beginner | The Rock, Paper, Scissors Game
-| [004](https://github.com/victorhugo81/100daysofpython/blob/main/day004/main.py) | Beginner | Password Generator
-| [005](https://github.com/victorhugo81/100daysofpython/blob/main/day005/main.py) | Beginner | Number Guessing Game
-| [006](https://github.com/victorhugo81/100daysofpython/blob/main/day006/main.py) | Beginner | Age Calculator
-| [007](https://github.com/victorhugo81/100daysofpython/blob/main/day007/main.py) | Beginner | Dragon Ball Hangman Game
-| [008](https://github.com/victorhugo81/100daysofpython/blob/main/day008/main.py) | Beginner | Caesar Cipher Encoder & Decoder
-| [009](https://github.com/victorhugo81/100daysofpython/blob/main/day009/main.py) | Beginner | The Secret Auction
-| [010](https://github.com/victorhugo81/100daysofpython/blob/main/day010/main.py) | Beginner | The Calculator
-| [011](https://github.com/victorhugo81/100daysofpython/blob/main/day011/main.py) | Beginner | Blackjack Game
+| Day | Project Level | Project Description |
+|-----|---------------|---------------------|
+| [000](https://github.com/victorhugo81/100daysofpython/blob/main/day000/main.py) | Beginner | Band Name Generator |
+| [001](https://github.com/victorhugo81/100daysofpython/blob/main/day001/main.py) | Beginner | Tip Calculator |
+| [002](https://github.com/victorhugo81/100daysofpython/blob/main/day002/main.py) | Beginner | The Pyramid Escape Room |
+| [003](https://github.com/victorhugo81/100daysofpython/blob/main/day003/main.py) | Beginner | The Rock, Paper, Scissors Game |
+| [004](https://github.com/victorhugo81/100daysofpython/blob/main/day004/main.py) | Beginner | Password Generator |
+| [005](https://github.com/victorhugo81/100daysofpython/blob/main/day005/main.py) | Beginner | Number Guessing Game |
+| [006](https://github.com/victorhugo81/100daysofpython/blob/main/day006/main.py) | Beginner | Age Calculator |
+| [007](https://github.com/victorhugo81/100daysofpython/blob/main/day007/main.py) | Beginner | Dragon Ball Hangman Game |
+| [008](https://github.com/victorhugo81/100daysofpython/blob/main/day008/main.py) | Beginner | Caesar Cipher Encoder & Decoder |
+| [009](https://github.com/victorhugo81/100daysofpython/blob/main/day009/main.py) | Beginner | The Secret Auction |
+| [010](https://github.com/victorhugo81/100daysofpython/blob/main/day010/main.py) | Beginner | The Calculator |
+| [011](https://github.com/victorhugo81/100daysofpython/blob/main/day011/main.py) | Beginner | Blackjack Game |
+| [012](https://github.com/victorhugo81/100daysofpython/blob/main/day012/main.py) | Beginner | Code Breaker |
 
 
 ## License
