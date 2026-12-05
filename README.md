@@ -11,15 +11,20 @@ This repository tracks my progress through the "100 Days of Python" challenge, w
 ```
 100daysofpython/
 ├── day000/
-│   └── main.py          # Day 0 project
+│   ├── main.py          # Day 0 project (solution)
+│   └── README.md        # Student handout for the project
 ├── day001/
-│   └── main.py          # Day 1 project
 ├── ...
-├── day012/
-│   ├── main.py          # Day 12 project
+├── day013/
+│   ├── main.py          # Day 13 project (solution)
 │   ├── art.py           # ASCII art used by the game
-│   ├── pyproject.toml   # uv project config (newer days)
-│   └── uv.lock
+│   ├── data.py          # Game data (newer days split code into modules)
+│   ├── README.md        # Student handout for the project
+│   └── pyproject.toml   # uv project config (newer days)
+├── day101/              # Bonus advanced project: enrollment forecast
+├── instructions/
+│   ├── day000.txt       # Plain-text copy of each student handout
+│   └── ...
 ├── .gitignore
 └── README.md
 ```
@@ -65,6 +70,24 @@ python3 main.py
 ```
 
 
+## Using This Repo to Teach
+
+Every project comes with a student handout that teachers can give to students who need to build it. Each handout includes:
+
+- **Your Mission:** what to build
+- **What You Will Practice:** the Python skills it covers
+- **How It Works:** the rules, with example output
+- **Step-by-Step Guide:** one function or feature at a time, with hints but no finished code
+- **Before You Submit:** a checklist students can use to check their work (and teachers can use for grading)
+- **Bonus Challenges:** extensions for students who finish early
+
+The handouts come in two formats:
+
+- `dayXXX/README.md`: formatted for reading on GitHub
+- `instructions/dayXXX.txt`: plain text for printing, email or a learning platform
+
+> **Note:** The `main.py` in each folder is a complete solution. Share only the handouts with students if you don't want them to see the answers.
+
 ## Topics Covered
 
 - **Days 1-10:** Python Basics (Variables, Data Types, Loops, Conditionals)
@@ -81,22 +104,28 @@ python3 main.py
 
 ## Project Index
 
-| Day | Project Level | Project Description |
-|-----|---------------|---------------------|
-| [000](https://github.com/victorhugo81/100daysofpython/blob/main/day000/main.py) | Beginner | Band Name Generator |
-| [001](https://github.com/victorhugo81/100daysofpython/blob/main/day001/main.py) | Beginner | Tip Calculator |
-| [002](https://github.com/victorhugo81/100daysofpython/blob/main/day002/main.py) | Beginner | The Pyramid Escape Room |
-| [003](https://github.com/victorhugo81/100daysofpython/blob/main/day003/main.py) | Beginner | The Rock, Paper, Scissors Game |
-| [004](https://github.com/victorhugo81/100daysofpython/blob/main/day004/main.py) | Beginner | Password Generator |
-| [005](https://github.com/victorhugo81/100daysofpython/blob/main/day005/main.py) | Beginner | Number Guessing Game |
-| [006](https://github.com/victorhugo81/100daysofpython/blob/main/day006/main.py) | Beginner | Age Calculator |
-| [007](https://github.com/victorhugo81/100daysofpython/blob/main/day007/main.py) | Beginner | Dragon Ball Hangman Game |
-| [008](https://github.com/victorhugo81/100daysofpython/blob/main/day008/main.py) | Beginner | Caesar Cipher Encoder & Decoder |
-| [009](https://github.com/victorhugo81/100daysofpython/blob/main/day009/main.py) | Beginner | The Secret Auction |
-| [010](https://github.com/victorhugo81/100daysofpython/blob/main/day010/main.py) | Beginner | The Calculator |
-| [011](https://github.com/victorhugo81/100daysofpython/blob/main/day011/main.py) | Beginner | Blackjack Game |
-| [012](https://github.com/victorhugo81/100daysofpython/blob/main/day012/main.py) | Beginner | Code Breaker |
-| [013](https://github.com/victorhugo81/100daysofpython/blob/main/day013/main.py) | Beginner | Skyline Showdown |
+| Day | Project Level | Project Description | Instructions |
+|-----|---------------|---------------------|--------------|
+| [000](https://github.com/victorhugo81/100daysofpython/blob/main/day000/main.py) | Beginner | Band Name Generator | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day000/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day000.txt) |
+| [001](https://github.com/victorhugo81/100daysofpython/blob/main/day001/main.py) | Beginner | Tip Calculator | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day001/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day001.txt) |
+| [002](https://github.com/victorhugo81/100daysofpython/blob/main/day002/main.py) | Beginner | The Pyramid Escape Room | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day002/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day002.txt) |
+| [003](https://github.com/victorhugo81/100daysofpython/blob/main/day003/main.py) | Beginner | The Rock, Paper, Scissors Game | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day003/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day003.txt) |
+| [004](https://github.com/victorhugo81/100daysofpython/blob/main/day004/main.py) | Beginner | Password Generator | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day004/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day004.txt) |
+| [005](https://github.com/victorhugo81/100daysofpython/blob/main/day005/main.py) | Beginner | Number Guessing Game | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day005/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day005.txt) |
+| [006](https://github.com/victorhugo81/100daysofpython/blob/main/day006/main.py) | Beginner | Age Calculator | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day006/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day006.txt) |
+| [007](https://github.com/victorhugo81/100daysofpython/blob/main/day007/main.py) | Beginner | Dragon Ball Hangman Game | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day007/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day007.txt) |
+| [008](https://github.com/victorhugo81/100daysofpython/blob/main/day008/main.py) | Beginner | Caesar Cipher Encoder & Decoder | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day008/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day008.txt) |
+| [009](https://github.com/victorhugo81/100daysofpython/blob/main/day009/main.py) | Beginner | The Secret Auction | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day009/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day009.txt) |
+| [010](https://github.com/victorhugo81/100daysofpython/blob/main/day010/main.py) | Beginner | The Calculator | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day010/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day010.txt) |
+| [011](https://github.com/victorhugo81/100daysofpython/blob/main/day011/main.py) | Beginner | Blackjack Game | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day011/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day011.txt) |
+| [012](https://github.com/victorhugo81/100daysofpython/blob/main/day012/main.py) | Beginner | Code Breaker | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day012/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day012.txt) |
+| [013](https://github.com/victorhugo81/100daysofpython/blob/main/day013/main.py) | Beginner | Skyline Showdown | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day013/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day013.txt) |
+
+### Bonus Project
+
+| Day | Project Level | Project Description | Instructions |
+|-----|---------------|---------------------|--------------|
+| [101](https://github.com/victorhugo81/100daysofpython/blob/main/day101/main.py) | Advanced | Enrollment Forecast (pandas, NumPy, Matplotlib, linear regression) | [Handout](https://github.com/victorhugo81/100daysofpython/blob/main/day101/README.md) · [Text](https://github.com/victorhugo81/100daysofpython/blob/main/instructions/day101.txt) |
 
 
 ## License
