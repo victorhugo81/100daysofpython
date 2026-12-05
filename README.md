@@ -96,6 +96,7 @@ python3 main.py
 | [010](https://github.com/victorhugo81/100daysofpython/blob/main/day010/main.py) | Beginner | The Calculator |
 | [011](https://github.com/victorhugo81/100daysofpython/blob/main/day011/main.py) | Beginner | Blackjack Game |
 | [012](https://github.com/victorhugo81/100daysofpython/blob/main/day012/main.py) | Beginner | Code Breaker |
+| [013](https://github.com/victorhugo81/100daysofpython/blob/main/day013/main.py) | Beginner | Skyline Showdown |
 
 
 ## License
